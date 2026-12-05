@@ -22,11 +22,11 @@ I care about clean architecture, secure authentication and automated tests.
 | Project | What it is | Stack |
 |---|---|---|
 | **Smart Life OS** | Graduation project: finance, health and tasks platform driven by Arabic text & voice commands (51 API endpoints) | Next.js · Express · MongoDB · GPT-4o · Whisper |
-| **[THE HARD Town](https://github.com/turki-al-harbi/thehard-community-portal)** | Web platform for a 1,000+ member gaming community with Discord/Steam login and a real-time admin dashboard | Next.js · TypeScript · MongoDB |
-| **[OLVEN](https://github.com/turki-al-harbi/olven)** | Arabic RTL productivity app that turns daily tasks into a game — self-hosted on Linux, 150+ automated tests | Next.js · SQLite |
+| **THE HARD Town** | Web platform for a 1,000+ member gaming community with Discord/Steam login and a real-time admin dashboard | Next.js · TypeScript · MongoDB |
+| **OLVEN** | Arabic RTL productivity app that turns daily tasks into a game — self-hosted on Linux, 150+ automated tests | Next.js · SQLite |
 | **Mihrab** | Bilingual prayer & iqama times app for Android and Windows, verified by 94 automated tests | Flutter · Kotlin |
 
-<sub>Linked projects are public (full commit history kept). Smart Life OS and Mihrab are private — happy to walk through them on request.</sub>
+<sub>Source code for these projects is private for now — happy to walk through it on request.</sub>
 
 ### 🎓 Education
 Diploma in Web Programming and Development (Assistant Engineer) — Technical College of Telecommunications and Information, Riyadh · 2026 · GPA 3.80/5
